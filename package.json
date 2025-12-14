@@ -1,0 +1,16 @@
+{
+  "name": "ruchit-tripathi-b57849231",
+  "version": "1.0.0",
+  "description": "Resume of Ruchit Tripathi",
+  "main": "index.js",
+  "bin": {
+    "ruchit-tripathi-b57849231": "./index.js"
+  },
+  "keywords": ["resume", "cli"],
+  "author": "Ruchit Tripathi",
+  "license": "ISC",
+  "dependencies": {
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2"
+  }
+}
